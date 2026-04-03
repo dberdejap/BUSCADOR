@@ -1,0 +1,17 @@
+function buscar(){
+    let ci = document.getElementById("ci").value;
+
+    let persona = datos.find(p => p.ci == ci);
+
+    if(persona){
+        document.getElementById("resultado").innerHTML =
+        "Dirección: " + persona.direccion + "<br>Edad: " + persona.edad;
+    }else{
+        document.getElementById("resultado").innerHTML = "No encontrado";
+    }
+}
+
+</script>
+
+</body>
+</html>
